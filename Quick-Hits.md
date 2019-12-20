@@ -21,7 +21,18 @@ Even if you are just starting off, get into the habit of knowing your stuff is w
 
 ## File Management
 
-Start off easy have one folder for all your development work and call it something generic like Web\Development\Coding.
+Start off easy have one folder for all your development work and call it something generic like Web or Development or Coding. Name it something you will remember but keep it generic. Don't jump into naming it the project or idea you are working on at the moment.  Start a few levels up so you have some breathing room to pivot to other things when you want to and you have enough ceiling above you to grow with your ideas.
+
+The second step is to name your sub-folders.  Name one folder Downloads.  Name another one Projects.  Etc.  This is just to give you enough flexibility to know where to find things.  As you find your own rhythm you can create a folder structure that works for you but for now, the goal is to keep your work organized.
+
+Development
+>> Downloads
+   >> Projects
+      >> Web Projects
+      >> Coding Projects
+      >> Programming Languages
+         >> HTML
+         >> CSS 
     
 
 
