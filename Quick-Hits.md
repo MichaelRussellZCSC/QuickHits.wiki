@@ -25,14 +25,14 @@ Start off easy have one folder for all your development work and call it somethi
 
 The second step is to name your sub-folders.  Name one folder Downloads.  Name another one Projects.  Etc.  This is just to give you enough flexibility to know where to find things.  As you find your own rhythm you can create a folder structure that works for you but for now, the goal is to keep your work organized.
 
-Development
-   Downloads
-    Projects
-       Web Projects
-       Coding Projects
-       Programming Languages
-          HTML
-          CSS 
+A. Development
+     B1.  Downloads
+     B2.  Projects
+     B3.  Web Projects
+     B4.  Coding Projects
+     B5.  Programming Languages
+             C1.  HTML
+             C2.  CSS 
     
 
 
