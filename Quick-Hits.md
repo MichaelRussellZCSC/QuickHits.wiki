@@ -28,9 +28,9 @@ The second step is to name your sub-folders.  Name one folder Downloads.  Name a
 1. Development
      2.  Downloads
      2.  Projects
-     2.  Web Projects
-     2.  Coding Projects
-     2.  Programming Languages
+1.      2.  Web Projects
+1.      2.  Coding Projects
+1.      2.  Programming Languages
              3.  HTML
              3.  CSS 
     
